@@ -1,0 +1,64 @@
+<mxfile host="app.diagrams.net" modified="2025-11-10T19:00:00.000Z" agent="5.0 (Windows NT 10.0; Win64; x64)" version="22.1.0" type="device">
+  <diagram id="primeDistribuidoraFluxo" name="Fluxo do Sistema Prime Distribuidora">
+    <mxGraphModel dx="1224" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" background="#FFFFFF" math="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <!-- Login -->
+        <mxCell id="2" value="Tela de Login&#10;(UsuarioDAO + usuarios.sql)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="240" y="80" width="180" height="80" as="geometry"/>
+        </mxCell>
+
+        <!-- Menu Principal -->
+        <mxCell id="3" value="Menu Principal&#10;(Acesso às telas)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="240" y="220" width="180" height="80" as="geometry"/>
+        </mxCell>
+
+        <!-- Cadastros -->
+        <mxCell id="4" value="Cadastros&#10;(Produtos / Clientes)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13" vertex="1" parent="1">
+          <mxGeometry x="60" y="360" width="180" height="80" as="geometry"/>
+        </mxCell>
+
+        <!-- Pedidos -->
+        <mxCell id="5" value="Pedidos / Vendas&#10;(Relaciona Clientes e Produtos)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#cc9966;fontSize=13" vertex="1" parent="1">
+          <mxGeometry x="240" y="360" width="180" height="80" as="geometry"/>
+        </mxCell>
+
+        <!-- Relatórios -->
+        <mxCell id="6" value="Relatórios&#10;(Resumo / Histórico de Vendas)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=13" vertex="1" parent="1">
+          <mxGeometry x="420" y="360" width="180" height="80" as="geometry"/>
+        </mxCell>
+
+        <!-- Banco de Dados -->
+        <mxCell id="7" value="Banco de Dados&#10;prime_distribuidora (usuarios.sql)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=13;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="240" y="520" width="200" height="80" as="geometry"/>
+        </mxCell>
+
+        <!-- Conexões -->
+        <mxCell id="8" source="2" target="3" edge="1" parent="1" style="endArrow=block;strokeWidth=2;strokeColor=#6c8ebf;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="9" source="3" target="4" edge="1" parent="1" style="endArrow=block;strokeWidth=2;strokeColor=#82b366;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="10" source="3" target="5" edge="1" parent="1" style="endArrow=block;strokeWidth=2;strokeColor=#82b366;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="11" source="3" target="6" edge="1" parent="1" style="endArrow=block;strokeWidth=2;strokeColor=#82b366;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="12" source="4" target="7" edge="1" parent="1" style="endArrow=open;dashed=1;strokeWidth=1.5;strokeColor=#9673a6;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="13" source="5" target="7" edge="1" parent="1" style="endArrow=open;dashed=1;strokeWidth=1.5;strokeColor=#9673a6;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="14" source="6" target="7" edge="1" parent="1" style="endArrow=open;dashed=1;strokeWidth=1.5;strokeColor=#9673a6;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
